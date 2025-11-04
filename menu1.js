@@ -82,7 +82,7 @@ async function sendData(bot, chatId, orderData) {
     const dataToSend = availableData[0];
     
     // Kirim data ke user
-    const message = `✅ *PEMBAYARAN DIKONFIRMASI*\n\n📦 *Data Anda:*\n\n📧 Email: \`${dataToSend.Email}\`\n🔑 Password: ${dataToSend.Password}\n\n_Terima kasih telah order!_\n\nKetik /start untuk order lagi.`;
+    const message = `✅ *PEMBAYARAN DIKONFIRMASI*\n\n📦 *Data Anda:*\n\n📧 Email: \`${dataToSend.Email}\`\n🔑 Password: ${dataToSend.Password}\n\n_Jika ada kendala terkait penggunaan email harap hubungi admin @igimonsan !!_\n\nKetik /start untuk order lagi.`;
     
     await bot.sendMessage(chatId, message, { parse_mode: 'Markdown' });
     
